@@ -1,7 +1,7 @@
 * [[Home]]
   * [[Aufbau des Projekts]]
-    * **[[Wichtige Änderungen]]**
+    * **[[Wichtig!|Wichtige Änderungen]]**
   * [[Hardware]]
   * [[Vorbereitungen]]
-    * [[Versionen der IDE und der Bibliotheken]]
-  * [[Quellen und weitere Links]]
+    * [[IDE, Versionen|Versionen der IDE und der Bibliotheken]]
+  * [[Quellen, Links|Quellen und weitere Links]]
