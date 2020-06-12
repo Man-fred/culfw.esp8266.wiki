@@ -1,4 +1,4 @@
-* [[Home]]
+* [[Startseite]]
   * [[Aufbau des Projekts]]
     * **[[Wichtig!|Wichtige Änderungen]]**
   * [[Hardware]]
