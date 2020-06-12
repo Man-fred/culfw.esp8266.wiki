@@ -17,7 +17,7 @@ Die [[Vorbereitungen]] zur Nutzung der Arduino-IDE für den ESP8266 sollten abge
 [[Aufbau, schematische Darstellung und Fotos des Projekts|Hardware]]
 
 ## Status des Projekts
-Im täglichen Einsatz ist das Projekt für 868 MHz mit USB- und WLAN-Anbindung und für 433 MHz. Als Geräte sind nur FS20 und Intertechno lesend und schreibend angebunden.
+Im täglichen Einsatz ist das Projekt für 868 MHz mit USB- und WLAN-Anbindung und für 433 MHz. Als Geräte sind FS20, FHT, Intertechno, MAX! lesend und schreibend angebunden.
 
 
 
