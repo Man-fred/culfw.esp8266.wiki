@@ -1,6 +1,7 @@
 * [[Startseite|Home]]
   * [[Aufbau des Projekts]]
     * **[[Wichtig!|Wichtige Änderungen]]**
+  * [[Versionshinweise]]
   * [[Hardware]]
   * [[Home of culfw]]
     * [[Command reference|https://htmlpreview.github.io/?https://github.com/Man-fred/culfw.esp8266/master/docs/commandref.html]]
